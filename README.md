@@ -46,34 +46,8 @@
 
 1. ![Задание6](https://github.com/IthnHuitn/Zabbix-HW2/blob/main/zabbix2-6.png)
 
-### Код скрипта 
-'''bash
-!/bin/bash
- # Скрипт для UserParameter Zabbix
- # Возвращает ФИО или дату в зависимости от аргумента
- 
- # Проверяем, что передан ровно один аргумент
- if [ $# -ne 1 ]; then
-     echo "Ошибка: Скрипт требует ровно один аргумент (1 или 2)."
-     exit 1
- fi
- 
- case "$1" in
-     "1")
-         # Возвращаем ваши ФИО
-         echo "Ефимов Вячеслав Романович"
-         ;;
-     "2")
-         # Возвращаем текущую дату в формате ГГГГ-ММ-ДД
-         date +"%Y-%m-%d"
-         ;;
-     *)
-         # Обработка неверного аргумента
-         echo "Ошибка: Неверный аргумент. Используйте 1 (для ФИО) или 2 (для даты)."
-         exit 1
-         ;;
- esac
-
+### Cкрипт
+https://drive.google.com/file/d/1Z16Yi5BwjJmWbrQA97VqECIR9mEFezQq/view?usp=sharing
 ### Задание 7
 
 1. ![Задание7](https://github.com/IthnHuitn/Zabbix-HW2/blob/main/zabbix2-7.png)
